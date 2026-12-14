@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"></head>
+<body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;max-width:640px;margin:0 auto;padding:20px;color:#1a1a1a;">
+  <p style="font-size:13px;margin-bottom:16px;"><a href="./index.html" style="color:#888;text-decoration:none;">← Back to archive</a></p>
+  
+  <h2 style="border-bottom:2px solid #1a1a1a;padding-bottom:8px;">
+    Signal &mdash; AI/Tech Digest &middot; December 14, 2026
+  </h2>
+  
+  <p style="color:#888;font-size:12px;">
+    20 picks from 145 candidates &middot; HN + Show HN + YouTube + Product Hunt + GitHub + Blogs &middot; last 7d
+  </p>
+  
+  <div style="background:#f7f7f7;border-left:3px solid #1a1a1a;padding:12px 16px;margin:16px 0;font-size:14px;line-height:1.7;color:#333;">
+    本周真正落地的是三件事：OpenAI 发布 GPT-6.3 Astra，多模态、长任务能力大幅提升，但价格和性能仍落后 Claude Fable 5.2；Anthropic 把 Agent Skills 捐给 Agentic AI Foundation，意味着 Claude Code 的技能生态开始标准化，第三方 skill 会越来越多；Product Hunt 上 Claude Duet、Claude Explore、Lenz 等围绕 Claude 的周边工具集中出现，说明「给 AI 加外挂」正成为独立产品方向。对 vibe coder 来说，本周最值得动手的是几个即插即用的 agent skill 和本地推理工具。
+  </div>
+  
+  <h3 style="font-size:14px;font-weight:700;color:#555;margin:24px 0 4px;">🚀 Product Hunt 新品（6 个）</h3>
+  <table width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">1.&nbsp;</span>
+            <a href="https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Signal+%28ID%3A+282581%29" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Claude Duet — Proactive AI agent for work</a><span style="font-size:12px;color:#999;margin-left:8px;">· 已出现 1 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">Claude 官方推出的主动式工作 agent，能自己判断下一步该做什么而不是等你下指令。对 vibe coder 来说，相当于多了一个会主动推进项目的助手，适合管理多任务小项目。</em>
+            <br><span style="font-size:12px;color:#aaa;">396 votes &middot; Product Hunt</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">2.&nbsp;</span>
+            <a href="https://www.producthunt.com/products/lenz-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Signal+%28ID%3A+282581%29" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Lenz — The second pair of eyes for your ChatGPT & Claude work</a>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">给 ChatGPT 和 Claude 的输出做二次检查的工具，能发现 AI 自己没意识到的错误。对 vibe coder 来说，AI 写的代码和文案经常有隐藏 bug，多一双眼睛能省掉很多返工。</em>
+            <br><span style="font-size:12px;color:#aaa;">340 votes &middot; Product Hunt</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">3.&nbsp;</span>
+            <a href="https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Signal+%28ID%3A+282581%29" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Nico — AI desktop buddy. Share your screen, talk about anything.</a>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">桌面 AI 伙伴，可以共享屏幕并语音对话，实时看着你的操作给建议。对 vibe coder 来说，调试 UI 或卡在某个报错时，直接让它看屏幕比复制粘贴报错信息快得多。</em>
+            <br><span style="font-size:12px;color:#aaa;">345 votes &middot; Product Hunt</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">4.&nbsp;</span>
+            <a href="https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Signal+%28ID%3A+282581%29" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Gemini 4 Live & Live Translate — Faster live voice AI and speech translation in 70+ languages</a>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">Google 的实时语音 AI 和 70 多种语言的同声传译，延迟更低。对 vibe coder 来说，做多语言小工具或语音交互 demo 时可以直接调用，不用自己搭语音管线。</em>
+            <br><span style="font-size:12px;color:#aaa;">243 votes &middot; Product Hunt</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">5.&nbsp;</span>
+            <a href="https://www.producthunt.com/products/nano-banana-3-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Signal+%28ID%3A+282581%29" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Nano Banana 3 — Google's image model with 8K output, transparency and layers</a><span style="font-size:12px;color:#999;margin-left:8px;">· 已出现 1 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">Google 图像模型升级，支持 8K 输出、透明背景和图层，适合直接产出可用的设计素材。对 vibe coder 来说，做小项目缺图标和插画时，生成后能直接拖进项目里用。</em>
+            <br><span style="font-size:12px;color:#aaa;">171 votes &middot; Product Hunt</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">6.&nbsp;</span>
+            <a href="https://www.producthunt.com/products/ideogram?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Signal+%28ID%3A+282581%29" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Ideogram 4.6 Dev — Open-weights image editing model you can run on 24 GB</a><span style="font-size:12px;color:#999;margin-left:8px;">· 已出现 1 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">开源权重的图像编辑模型，24GB 显存就能本地跑，不用调 API。对 vibe coder 来说，做需要批量改图的小工具时可以本地部署，省掉 API 费用和网络延迟。</em>
+            <br><span style="font-size:12px;color:#aaa;">189 votes &middot; Product Hunt</span>
+          </td>
+        </tr></table>
+  <h3 style="font-size:14px;font-weight:700;color:#555;margin:24px 0 4px;">🐙 GitHub 项目（9 个）</h3>
+  <table width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">7.&nbsp;</span>
+            <a href="https://github.com/mksglu/context-mode" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Mksglu / context-mode</a><span style="font-size:12px;color:#999;margin-left:8px;">· 已出现 2 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">本地插件，把工具输出挡在 coding agent 的上下文窗口外，用 SQLite 搜索按需取回。对 vibe coder 来说，长项目里 AI 不会因为上下文塞满而变笨，还能省 token。</em>
+            <br><span style="font-size:12px;color:#aaa;">+1,059 stars today &middot; 39,314 total &middot; JavaScript &middot; GitHub Trending</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">8.&nbsp;</span>
+            <a href="https://github.com/DietrichGebert/ponytail" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">DietrichGebert / ponytail</a><span style="font-size:12px;color:#999;margin-left:8px;">· 已出现 1 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">让 AI agent 像「最懒的资深工程师」一样思考，能不写代码就不写。对 vibe coder 来说，AI 经常过度设计，这个 skill 能逼它给出更简单、更少代码的方案。</em>
+            <br><span style="font-size:12px;color:#aaa;">+1,316 stars today &middot; 212,240 total &middot; JavaScript &middot; GitHub Trending</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">9.&nbsp;</span>
+            <a href="https://github.com/cloudflare/security-audit-skill" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Cloudflare / security-audit-skill</a><span style="font-size:12px;color:#999;margin-left:8px;">· 已出现 2 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">Cloudflare 出的 coding agent 安全审计 skill，分阶段检查代码并输出可验证的机器可读结果。对 vibe coder 来说，上线前跑一遍能发现明显的安全漏洞，不用自己懂渗透测试。</em>
+            <br><span style="font-size:12px;color:#aaa;">+820 stars today &middot; 87,163 total &middot; JavaScript &middot; GitHub Trending</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">10.&nbsp;</span>
+            <a href="https://github.com/jackwener/OpenCLI" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Jackwener / OpenCLI</a><span style="font-size:12px;color:#999;margin-left:8px;">· 已出现 1 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">把任意网站变成 CLI，并让 AI agent 操作你已登录的 Chrome，内置 170 多个站点适配。对 vibe coder 来说，做网页自动化小工具时不用自己写爬虫和登录逻辑。</em>
+            <br><span style="font-size:12px;color:#aaa;">33,355 total &middot; JavaScript &middot; GitHub Trending</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">11.&nbsp;</span>
+            <a href="https://github.com/tt-a1i/archify" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Tt-a1i / archify</a><span style="font-size:12px;color:#d97706;margin-left:8px;">· 已出现 3 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">Agent skill，能把想法、计划或代码库变成交互式图表和单页说明，支持 10 种图类型。对 vibe coder 来说，向别人解释自己项目结构时，一句话就能生成可交互的架构图。</em>
+            <br><span style="font-size:12px;color:#aaa;">109,757 total &middot; JavaScript &middot; GitHub Trending</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">12.&nbsp;</span>
+            <a href="https://github.com/AlexsJones/llmfit" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">AlexsJones / llmfit</a>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">一条命令就能查出你的电脑能跑哪些本地模型，覆盖几百个模型和供应商。对 vibe coder 来说，想本地跑 LLM 但不知道硬件够不够时，先跑它比盲目下载模型省事。</em>
+            <br><span style="font-size:12px;color:#aaa;">+202 stars today &middot; 40,302 total &middot; Rust &middot; GitHub Trending</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">13.&nbsp;</span>
+            <a href="https://github.com/magnitudedev/magnitude" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Magnitudedev / magnitude</a>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">开源推理引擎，把模型拆分到 GPU、内存和 SSD 上跑，普通 Mac 和 PC 也能运行大模型。对 vibe coder 来说，没有高端显卡也能本地跑 AI，做离线小工具更方便。</em>
+            <br><span style="font-size:12px;color:#aaa;">19,122 total &middot; Rust &middot; GitHub Trending</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">14.&nbsp;</span>
+            <a href="https://github.com/unslothai/unsloth" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Unslothai / unsloth</a><span style="font-size:12px;color:#999;margin-left:8px;">· 已出现 2 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">带本地 UI 的模型运行和训练工具，支持 GGUF、MLX 和多种新模型。对 vibe coder 来说，想微调一个小模型做特定任务时，有图形界面就不用啃命令行和配置文件。</em>
+            <br><span style="font-size:12px;color:#aaa;">83,885 total &middot; Python &middot; GitHub Trending</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">15.&nbsp;</span>
+            <a href="https://github.com/VoltAgent/awesome-design-md" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">VoltAgent / awesome-design-md</a><span style="font-size:12px;color:#d97706;margin-left:8px;">· 已出现 4 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">收集了各大品牌设计系统的 DESIGN.md 文件，丢进项目就能让 coding agent 生成风格匹配的 UI。对 vibe coder 来说，不会设计也能让 AI 做出看起来专业的界面。</em>
+            <br><span style="font-size:12px;color:#aaa;">140,228 total &middot; GitHub Trending</span>
+          </td>
+        </tr></table>
+  <h3 style="font-size:14px;font-weight:700;color:#555;margin:24px 0 4px;">📰 文章 / 博客（4 个）</h3>
+  <table width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">16.&nbsp;</span>
+            <a href="https://openai.com/index/introducing-gpt-6-3-astra" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Introducing GPT‑6.3 Astra</a><span style="font-size:12px;color:#d97706;margin-left:8px;">· 已出现 3 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">OpenAI 新旗舰模型，能看图、听声音并连续工作数小时，适合让 agent 独立完成多步骤任务。对 vibe coder 来说，写小项目、做原型时可以直接把整段需求丢给它跑完。</em>
+            <br><span style="font-size:12px;color:#aaa;">Dec 11 &middot; OpenAI blog</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">17.&nbsp;</span>
+            <a href="https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Donating Agent Skills to the Agentic AI Foundation</a><span style="font-size:12px;color:#d97706;margin-left:8px;">· 已出现 4 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">Anthropic 把 Agent Skills 规范捐给中立基金会，意味着 Claude Code 的 skill 生态会标准化，以后第三方 skill 可以跨工具复用。对 vibe coder 来说，装一个 skill 就能给 AI 加新能力，不用自己写代码。</em>
+            <br><span style="font-size:12px;color:#aaa;">Anthropic blog</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">18.&nbsp;</span>
+            <a href="https://getfrostbyte.dev/?via=hn" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code</a><span style="font-size:12px;color:#999;margin-left:8px;">· 已出现 1 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">轻量级 Linear 替代品，专门为配合 Claude Code 设计，可以把任务直接交给 AI 执行。对 vibe coder 来说，用看板管理小项目的同时让 Claude Code 认领任务，比手动复制需求高效。</em>
+            <br><span style="font-size:12px;color:#aaa;">58 pts &middot; 39 comments &middot; <a href="https://news.ycombinator.com/item?id=50802246" style="color:#aaa;">discuss</a> &middot; Show HN</span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:12px 0; border-bottom:1px solid #eee; vertical-align:top;">
+            <span style="color:#bbb;font-size:12px;">19.&nbsp;</span>
+            <a href="https://github.com/riseandignite/minimail" style="font-size:15px;font-weight:600;color:#1a1a1a;text-decoration:none;">Show HN: Minimail – A Gmail client for multiple accounts and AI agents</a><span style="font-size:12px;color:#999;margin-left:8px;">· 已出现 1 天</span>
+            <br><em style="font-size:13px;color:#666;line-height:1.5;">支持多账号和 AI agent 的 Gmail 客户端，可以让 agent 帮你读邮件、分类和起草回复。对 vibe coder 来说，做邮件自动化小工具时可以直接基于它改，不用从零接 Gmail API。</em>
+            <br><span style="font-size:12px;color:#aaa;">58 pts &middot; 36 comments &middot; <a href="https://news.ycombinator.com/item?id=50807502" style="color:#aaa;">discuss</a> &middot; Show HN</span>
+          </td>
+        </tr></table>
+  <p style="color:#ccc;font-size:11px;margin-top:24px;">Signal &mdash; built for OIM3640</p>
+</body>
+</html>
